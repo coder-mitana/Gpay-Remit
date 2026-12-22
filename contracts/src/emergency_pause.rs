@@ -74,6 +74,9 @@ pub struct PauseVote {
     pub vote_count: u32,
     /// Timestamp when the vote was created.
     pub created_at: u64,
+
+    pub id: String;
+    pub userName: String;
 }
 
 // ---------------------------------------------------------------------------
@@ -87,6 +90,7 @@ pub enum PauseStorageKey {
     ActiveVote,
     PauseState,
     FunctionPause(Symbol),
+    Delivered,
 }
 
 // ---------------------------------------------------------------------------
